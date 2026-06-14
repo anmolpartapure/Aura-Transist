@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "990918227272",
+    "firebase_url": "https://com-sbr-auratransist-3df2a-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "com-sbr-auratransist-3df2a",
+    "storage_bucket": "com-sbr-auratransist-3df2a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:990918227272:android:47539a2e8415e3bb26ef7d",
+        "android_client_info": {
+          "package_name": "com.example.aura_transit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArGWqgRBm5KO_LxK3YOHJoPT0SGRSYE2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:990918227272:android:282171f59677534326ef7d",
+        "android_client_info": {
+          "package_name": "com.sbr.auratransist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArGWqgRBm5KO_LxK3YOHJoPT0SGRSYE2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
